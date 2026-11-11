@@ -168,6 +168,33 @@ Year,Day,Part,Lang,Name,Result,Time (ms)
 2018,10,2,AWK,The Stars Align,10240,
 2018,11,X,C,Chronal Charge,20 62,259
 2018,11,2,C,Chronal Charge,229 61 16,
+2018,12,X,Haskell,Subterranean Sustainability,4200,26
+2018,12,2,Haskell,Subterranean Sustainability,9699999999321,
+2018,13,X,Haskell,Mine Cart Madness,38_57,74
+2018,13,2,Haskell,Mine Cart Madness,4_92,
+2018,14,X,Haskell,Chocolate Charts,3410710325,5565
+2018,14,2,Haskell,Chocolate Charts,20216138,
+2018,15,X,Haskell,Beverage Bandits,222831,3112
+2018,15,2,Haskell,Beverage Bandits,54096,
+2018,16,X,Haskell,Chronal Classification,547,64
+2018,16,2,Haskell,Chronal Classification,582,
+2018,17,X,Haskell,Reservoir Research,31158,915
+2018,17,2,Haskell,Reservoir Research,25419,
+2018,18,X,Haskell,Settlers of The North Pole,653184,4853
+2018,18,2,Haskell,Settlers of The North Pole,169106,
+2018,19,X,Haskell,Go With The Flow,2352,27
+2018,19,2,Haskell,Go With The Flow,24619952,
+2018,20,X,Haskell,A Regular Map,4432,561
+2018,20,2,Haskell,A Regular Map,8681,
+2018,21,X,Haskell,Chronal Conversion,4797782,26
+2018,21,2,Haskell,Chronal Conversion,6086461,
+2018,22,X,Haskell,Mode Maze,11359,1279
+2018,22,2,Haskell,Mode Maze,976,
+2018,23,X,Haskell,Experimental Emergency Teleportation,730,512
+2018,23,2,Haskell,Experimental Emergency Teleportation,48202279,
+2018,24,X,Haskell,Immune System Simulator 20XX,16747,402
+2018,24,2,Haskell,Immune System Simulator 20XX,5923,
+2018,25,X,Haskell,Four-Dimensional Adventure,324,100
 2020,1,X,Haskell,Report Repair,712075,63
 2020,1,2,Haskell,Report Repair,145245270,
 2020,2,X,Haskell,Password Philosophy,422,26

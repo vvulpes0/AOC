@@ -195,6 +195,20 @@ Year,Day,Part,Lang,Name,Result,Time (ms)
 2018,24,X,Haskell,Immune System Simulator 20XX,16747,402
 2018,24,2,Haskell,Immune System Simulator 20XX,5923,
 2018,25,X,Haskell,Four-Dimensional Adventure,324,100
+2019,1,X,Haskell,The Tyranny of the Rocket Equation,3226822,26
+2019,1,2,Haskell,The Tyranny of the Rocket Equation,4837367,
+2019,2,X,Haskell,1202 Program Alarm,3058646,76
+2019,2,2,Haskell,1202 Program Alarm,8976,
+2019,5,X,Haskell,Sunny with a Chance of Asteroids,15386262,27
+2019,5,2,Haskell,Sunny with a Chance of Asteroids,10376124,
+2019,7,X,Haskell,Amplification Circuit,422858,27
+2019,7,2,Haskell,Amplification Circuit,14897241,
+2019,9,X,Haskell,Sensor Boost,3765554916,224
+2019,9,2,Haskell,Sensor Boost,76642,
+2019,23,X,Haskell,Category Six,23213,1814
+2019,23,2,Haskell,Category Six,17874,
+2019,24,X,Haskell,Planet of Discord,32776479,1076
+2019,24,2,Haskell,Planet of Discord,2017,
 2020,1,X,Haskell,Report Repair,712075,63
 2020,1,2,Haskell,Report Repair,145245270,
 2020,2,X,Haskell,Password Philosophy,422,26
@@ -462,3 +476,26 @@ Year,Day,Part,Lang,Name,Result,Time (ms)
 2025,11,X,Python,Reactor,497,78
 2025,11,2,Python,Reactor,358564784931864,
 2025,12,X,Python,Christmas Tree Farm,463,41
+2026,1,X,OCaml,Dusty Shed,273992372,11
+2026,1,2,OCaml,Dusty Shed,100606968,
+2026,2,X,OCaml,Fulminating Farmland,3914,11
+2026,2,2,OCaml,Fulminating Farmland,6451,
+2026,3,X,OCaml,Foggy Forest,390,66
+2026,3,2,OCaml,Foggy Forest,2408,
+2026,4,X,OCaml,Perilous Pier,8119,286
+2026,4,2,OCaml,Perilous Pier,1610,
+2026,5,X,OCaml,Rhythmic Factory,21660,109
+2026,5,2,OCaml,Rhythmic Factory,41762945,
+2026,6,X,OCaml,Obscured Airfield,849,24
+2026,6,2,OCaml,Obscured Airfield,35_39,
+2026,7,X,OCaml,Lava Flows,14174_16656,2705
+2026,7,2,OCaml,Lava Flows,11427_19352,
+2026,8,X,OCaml,Word Pass,nqjbhnscjqmhnqjb,11
+2026,8,2,OCaml,Word Pass,scjjqnhmqsjbhmqs,
+2026,9,X,OCaml,Peaceful Parlor,7968858132,686
+2026,9,2,OCaml,Peaceful Parlor,8735546897,
+2026,10,X,OCaml,Icy Expanse,36480204800,1938
+2026,10,2,OCaml,Icy Expanse,725529600,
+2026,11,X,OCaml,Sprawling Warehouse,20000939,184
+2026,11,2,OCaml,Sprawling Warehouse,181611556387898,
+2026,12,X,OCaml,Unfathomable Workshop,885753094264864,757
